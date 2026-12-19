@@ -26,5 +26,6 @@ export const projects: Project[] = [
     image: "/images/projects/rice-disease.svg",
     imageAlt: "Leaf classification sample and Grad-CAM style attention preview",
     metric: "99.53% Accuracy",
+    repoUrl: "https://github.com/firnandoo93/PaddyClassification",
   },
 ];
