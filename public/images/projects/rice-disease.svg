@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 338" fill="none">
+  <rect width="600" height="338" fill="#F4F7FA"/>
+  <rect x="28" y="28" width="260" height="282" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="48" y="56" font-family="ui-monospace,monospace" font-size="13" font-weight="600" fill="#080C13">Input Leaf Sample</text>
+  <rect x="48" y="74" width="220" height="214" rx="10" fill="#ECFDF5"/>
+  <path d="M98 268 C108 188, 162 122, 226 96 C214 166, 174 232, 98 268 Z" fill="#10B981" fill-opacity="0.72"/>
+  <path d="M108 258 L216 108" stroke="#065F46" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="156" cy="176" rx="14" ry="8" transform="rotate(-35 156 176)" fill="#B45309" fill-opacity="0.8"/>
+  <ellipse cx="182" cy="144" rx="9" ry="6" transform="rotate(-40 182 144)" fill="#B45309" fill-opacity="0.65"/>
+  <rect x="118" y="122" width="96" height="96" rx="8" stroke="#5D58E0" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <rect x="308" y="28" width="264" height="282" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="328" y="56" font-family="ui-monospace,monospace" font-size="13" font-weight="600" fill="#080C13">Grad-CAM Heatmap</text>
+  <defs>
+    <radialGradient id="heat" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.9"/>
+      <stop offset="42%" stop-color="#F59E0B" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#10B981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="328" y="74" width="224" height="162" rx="10" fill="#0F172A"/>
+  <circle cx="438" cy="154" r="68" fill="url(#heat)"/>
+  <text x="328" y="264" font-family="ui-monospace,monospace" font-size="12" fill="#526071">InceptionV3 Confidence</text>
+  <text x="504" y="264" font-family="ui-monospace,monospace" font-size="12" font-weight="700" fill="#065F46">94.2%</text>
+  <rect x="328" y="274" width="224" height="10" rx="5" fill="#EEF2F7"/>
+  <rect x="328" y="274" width="210" height="10" rx="5" fill="#5D58E0"/>
+</svg>

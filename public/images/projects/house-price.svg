@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 338" fill="none">
+  <rect width="600" height="338" fill="#F4F7FA"/>
+  <rect x="28" y="28" width="544" height="282" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="52" y="60" font-family="ui-monospace,monospace" font-size="13" font-weight="600" fill="#080C13">Predicted vs Actual Price</text>
+  <rect x="464" y="42" width="84" height="24" rx="12" fill="#EEF0FC"/>
+  <text x="479" y="59" font-family="ui-monospace,monospace" font-size="12" font-weight="700" fill="#5D58E0">R² = 0.77</text>
+  <line x1="68" y1="268" x2="532" y2="268" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="68" y1="88" x2="68" y2="268" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M84 252 L512 104 L512 138 L84 270 Z" fill="#8884FF" fill-opacity="0.12"/>
+  <line x1="84" y1="261" x2="512" y2="120" stroke="#5D58E0" stroke-width="2.5"/>
+  <circle cx="116" cy="242" r="5" fill="#5D58E0"/>
+  <circle cx="148" cy="236" r="5" fill="#8884FF"/>
+  <circle cx="182" cy="214" r="5" fill="#5D58E0"/>
+  <circle cx="218" cy="216" r="5" fill="#A18DDA"/>
+  <circle cx="256" cy="196" r="5" fill="#5D58E0"/>
+  <circle cx="294" cy="184" r="5" fill="#8884FF"/>
+  <circle cx="332" cy="178" r="5" fill="#5D58E0"/>
+  <circle cx="368" cy="156" r="5" fill="#A18DDA"/>
+  <circle cx="408" cy="148" r="5" fill="#5D58E0"/>
+  <circle cx="448" cy="134" r="5" fill="#8884FF"/>
+  <circle cx="486" cy="128" r="5" fill="#5D58E0"/>
+</svg>

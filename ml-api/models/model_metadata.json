@@ -1,0 +1,130 @@
+{
+  "model_name": "house-prices-rf",
+  "model_version": "rf200-mf0.5-v1",
+  "algorithm": "RandomForestRegressor (SimpleImputer + 200 trees)",
+  "sklearn_version": "1.9.1",
+  "python_version": "3.11.9",
+  "trained_at": "2026-12-19T08:09:32.263601+00:00",
+  "dataset": {
+    "name": "Kaggle House Prices (train.csv)",
+    "rows": 1460,
+    "train_rows": 1168,
+    "test_rows": 292,
+    "target_min": 34900,
+    "target_max": 755000,
+    "target_mean": 180921
+  },
+  "metrics": {
+    "mae": 20812.22,
+    "rmse": 38453.55,
+    "r2": 0.7677,
+    "quality_gate_max_mae": 25000.0
+  },
+  "features": [
+    "OverallQual",
+    "GrLivArea",
+    "GarageArea",
+    "TotalBsmtSF",
+    "1stFlrSF",
+    "FullBath",
+    "TotRmsAbvGrd",
+    "YearBuilt",
+    "YearRemodAdd",
+    "LotArea"
+  ],
+  "feature_importances": [
+    {
+      "feature": "OverallQual",
+      "importance": 0.3813
+    },
+    {
+      "feature": "GrLivArea",
+      "importance": 0.1624
+    },
+    {
+      "feature": "YearBuilt",
+      "importance": 0.0978
+    },
+    {
+      "feature": "TotalBsmtSF",
+      "importance": 0.0931
+    },
+    {
+      "feature": "GarageArea",
+      "importance": 0.0795
+    },
+    {
+      "feature": "1stFlrSF",
+      "importance": 0.0521
+    },
+    {
+      "feature": "LotArea",
+      "importance": 0.0455
+    },
+    {
+      "feature": "FullBath",
+      "importance": 0.0327
+    },
+    {
+      "feature": "YearRemodAdd",
+      "importance": 0.0279
+    },
+    {
+      "feature": "TotRmsAbvGrd",
+      "importance": 0.0277
+    }
+  ],
+  "feature_ranges": {
+    "OverallQual": {
+      "min": 1,
+      "max": 10,
+      "median": 6
+    },
+    "GrLivArea": {
+      "min": 334,
+      "max": 5642,
+      "median": 1464
+    },
+    "GarageArea": {
+      "min": 0,
+      "max": 1418,
+      "median": 480
+    },
+    "TotalBsmtSF": {
+      "min": 0,
+      "max": 6110,
+      "median": 992
+    },
+    "1stFlrSF": {
+      "min": 334,
+      "max": 4692,
+      "median": 1087
+    },
+    "FullBath": {
+      "min": 0,
+      "max": 3,
+      "median": 2
+    },
+    "TotRmsAbvGrd": {
+      "min": 2,
+      "max": 14,
+      "median": 6
+    },
+    "YearBuilt": {
+      "min": 1872,
+      "max": 2010,
+      "median": 1973
+    },
+    "YearRemodAdd": {
+      "min": 1950,
+      "max": 2010,
+      "median": 1994
+    },
+    "LotArea": {
+      "min": 1300,
+      "max": 215245,
+      "median": 9478
+    }
+  },
+  "model_file_kb": 4107.9
+}

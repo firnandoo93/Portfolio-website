@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 338" fill="none">
+  <rect width="600" height="338" fill="#F4F7FA"/>
+  <rect x="28" y="28" width="270" height="282" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="48" y="58" font-family="ui-monospace,monospace" font-size="13" font-weight="600" fill="#080C13">Sentiment Share</text>
+  <text x="48" y="108" font-family="system-ui,sans-serif" font-size="12" fill="#526071">Positive</text>
+  <rect x="48" y="118" width="224" height="20" rx="6" fill="#EEF2F7"/>
+  <rect x="48" y="118" width="166" height="20" rx="6" fill="#10B981"/>
+  <text x="48" y="170" font-family="system-ui,sans-serif" font-size="12" fill="#526071">Neutral</text>
+  <rect x="48" y="180" width="224" height="20" rx="6" fill="#EEF2F7"/>
+  <rect x="48" y="180" width="64" height="20" rx="6" fill="#8884FF"/>
+  <text x="48" y="232" font-family="system-ui,sans-serif" font-size="12" fill="#526071">Negative</text>
+  <rect x="48" y="242" width="224" height="20" rx="6" fill="#EEF2F7"/>
+  <rect x="48" y="242" width="42" height="20" rx="6" fill="#A472D1"/>
+
+  <rect x="318" y="28" width="254" height="282" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="338" y="58" font-family="ui-monospace,monospace" font-size="13" font-weight="600" fill="#080C13">Confusion Matrix</text>
+  <rect x="342" y="84" width="64" height="64" rx="8" fill="#5D58E0"/>
+  <text x="364" y="121" font-family="ui-monospace,monospace" font-size="14" font-weight="700" fill="#FFFFFF">92</text>
+  <rect x="413" y="84" width="64" height="64" rx="8" fill="#EEF0FC"/>
+  <text x="441" y="121" font-family="ui-monospace,monospace" font-size="13" fill="#526071">5</text>
+  <rect x="484" y="84" width="64" height="64" rx="8" fill="#F4F7FA"/>
+  <text x="512" y="121" font-family="ui-monospace,monospace" font-size="13" fill="#526071">3</text>
+  <rect x="342" y="155" width="64" height="64" rx="8" fill="#EEF0FC"/>
+  <text x="370" y="192" font-family="ui-monospace,monospace" font-size="13" fill="#526071">6</text>
+  <rect x="413" y="155" width="64" height="64" rx="8" fill="#8884FF"/>
+  <text x="435" y="192" font-family="ui-monospace,monospace" font-size="14" font-weight="700" fill="#FFFFFF">85</text>
+  <rect x="484" y="155" width="64" height="64" rx="8" fill="#EEF0FC"/>
+  <text x="512" y="192" font-family="ui-monospace,monospace" font-size="13" fill="#526071">9</text>
+  <rect x="342" y="226" width="64" height="64" rx="8" fill="#F4F7FA"/>
+  <text x="370" y="263" font-family="ui-monospace,monospace" font-size="13" fill="#526071">4</text>
+  <rect x="413" y="226" width="64" height="64" rx="8" fill="#EEF0FC"/>
+  <text x="441" y="263" font-family="ui-monospace,monospace" font-size="13" fill="#526071">7</text>
+  <rect x="484" y="226" width="64" height="64" rx="8" fill="#5D58E0"/>
+  <text x="506" y="263" font-family="ui-monospace,monospace" font-size="14" font-weight="700" fill="#FFFFFF">89</text>
+</svg>
