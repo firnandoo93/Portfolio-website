@@ -22,7 +22,7 @@
   <rect x="328" y="74" width="224" height="162" rx="10" fill="#0F172A"/>
   <circle cx="438" cy="154" r="68" fill="url(#heat)"/>
   <text x="328" y="264" font-family="ui-monospace,monospace" font-size="12" fill="#526071">InceptionV3 Confidence</text>
-  <text x="504" y="264" font-family="ui-monospace,monospace" font-size="12" font-weight="700" fill="#065F46">94.2%</text>
+  <text x="498" y="264" font-family="ui-monospace,monospace" font-size="12" font-weight="700" fill="#065F46">99.53%</text>
   <rect x="328" y="274" width="224" height="10" rx="5" fill="#EEF2F7"/>
-  <rect x="328" y="274" width="210" height="10" rx="5" fill="#5D58E0"/>
+  <rect x="328" y="274" width="222" height="10" rx="5" fill="#5D58E0"/>
 </svg>

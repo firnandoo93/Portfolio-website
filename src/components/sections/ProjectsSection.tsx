@@ -65,7 +65,15 @@ export function ProjectsSection() {
         </p>
 
         {filteredProjects.length > 0 ? (
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <div
+            className={`grid grid-cols-1 gap-6 ${
+              filteredProjects.length === 1
+                ? "max-w-lg"
+                : filteredProjects.length === 2
+                  ? "md:grid-cols-2"
+                  : "md:grid-cols-2 xl:grid-cols-3"
+            }`}
+          >
             {filteredProjects.map((project) => (
               <ProjectCard key={project.id} project={project} />
             ))}

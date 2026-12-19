@@ -1,6 +1,6 @@
 # Firnando — Data Science & Machine Learning Portfolio
 
-Personal portfolio website for **Muhamad Firnando**, built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**, paired with a standalone **FastAPI + scikit-learn** inference backend for the live **House Price Valuation** interactive demo.
+Personal portfolio website for **Fadel Muhamad Firnando**, built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**, paired with a standalone **FastAPI + scikit-learn** inference backend for the live **House Price Valuation** interactive demo.
 
 ## Features
 

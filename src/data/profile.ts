@@ -1,6 +1,6 @@
 export const profile = {
   brand: "Firnando",
-  fullName: "Muhamad Firnando",
+  fullName: "Fadel Muhamad Firnando",
   eyebrow: "Data Science & ML Portfolio",
   heroIntro:
     "I explore data to uncover meaningful patterns, generate actionable insights, and build predictive machine learning models for better decisions.",
@@ -17,7 +17,7 @@ export const profile = {
   gmailComposeUrl:
     "https://mail.google.com/mail/?view=cm&fs=1&to=nando93firnando@gmail.com",
   aboutBio:
-    "An Informatics Engineering graduate specializing in Data Science, Artificial Intelligence, and Deep Learning. My academic research focuses on Computer Vision using InceptionV3 (TensorFlow/Keras), complemented by intensive training in a Data Science & AI Bootcamp. Proficient in Python and SQL for data processing, statistical analysis, and machine learning modeling, I enjoy turning complex datasets into clear, practical solutions.",
+    "I'm Fadel Muhamad Firnando, an Informatics Engineering graduate specializing in Data Science, Artificial Intelligence, and Deep Learning. Proven academic research background in developing Computer Vision models using InceptionV3 (TensorFlow/Keras), achieving a 99.53% accuracy rate, further complemented by intensive training in a Data Science & AI Bootcamp. Proficient in Python and SQL for data processing, statistical analysis, and machine learning modeling. Possesses strong analytical skills, high attention to detail, and the ability to thrive both independently and collaboratively in team environments. Eager to contribute to data management and optimization to drive strategic business decisions.",
   socials: {
     github: "https://github.com/firnandoo93",
     linkedin: "https://linkedin.com/in/muhamadfirnando/",

@@ -19,7 +19,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Firnando — Data Science & Machine Learning Portfolio",
   description:
-    "Personal Data Science and Machine Learning portfolio of Muhamad Firnando, showcasing predictive modeling, exploratory data analysis, and computer vision projects.",
+    "Personal Data Science and Machine Learning portfolio of Fadel Muhamad Firnando, showcasing predictive modeling, exploratory data analysis, and computer vision projects.",
   icons: {
     icon: "/images/logo-nando.svg",
   },
