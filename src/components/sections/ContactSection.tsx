@@ -13,8 +13,11 @@ interface ContactSectionProps {
 
 export function ContactSection({ onOpenEmail }: ContactSectionProps) {
   return (
-    <section id="contact" className="bg-surface-primary py-20 sm:py-28">
-      <div className="mx-auto max-w-6xl px-4 text-center sm:px-6 lg:px-8">
+    <section
+      id="contact"
+      className="relative bg-transparent py-20 sm:py-28 lg:flex lg:min-h-[calc(100dvh-10.25rem)] lg:flex-col lg:justify-center lg:py-12"
+    >
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-4 text-center sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Contact"
           title="Let's Connect"
@@ -26,7 +29,7 @@ export function ContactSection({ onOpenEmail }: ContactSectionProps) {
         <button
           type="button"
           onClick={onOpenEmail}
-          className="mb-10 inline-flex items-center gap-3 rounded-xl bg-primary px-8 py-4 text-base font-semibold text-content-primary shadow-sm transition-colors hover:bg-primary-hover active:scale-[0.98] cursor-pointer"
+          className="mb-10 inline-flex items-center gap-3 rounded-xl bg-primary px-8 py-4 text-base font-semibold text-content-on-primary shadow-sm transition-colors hover:bg-primary-hover active:scale-[0.98] cursor-pointer"
         >
           <MailIcon className="h-5 w-5" />
           <span>Send Me an Email</span>

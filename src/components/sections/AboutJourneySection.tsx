@@ -18,23 +18,23 @@ export function AboutJourneySection() {
   return (
     <section
       id="about"
-      className="border-t border-border bg-surface-main py-20 sm:py-24"
+      className="relative flex flex-1 flex-col justify-center border-t border-border bg-transparent py-10 sm:py-12 lg:py-6"
     >
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Background"
           title="About & Journey"
-          className="mb-10 sm:mb-12"
+          className="mb-6 sm:mb-7 lg:mb-5"
         />
 
-        <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
+        <div className="grid grid-cols-1 items-stretch gap-5 lg:grid-cols-12">
           {/* Left Column: About Me card + 3 Stat cards */}
-          <div className="flex flex-col gap-6 lg:col-span-6">
-            <div className="flex-1 rounded-2xl border border-border bg-surface-primary p-6 shadow-sm sm:p-7">
-              <h3 className="mb-4 text-lg font-bold text-content-primary">
+          <div className="flex flex-col gap-5 lg:col-span-6">
+            <div className="flex-1 rounded-2xl border border-border bg-surface-primary p-5 shadow-sm sm:p-6">
+              <h3 className="mb-3 text-lg font-bold text-content-primary">
                 About Me
               </h3>
-              <p className="text-sm leading-relaxed text-content-secondary text-pretty sm:text-base">
+              <p className="text-sm leading-relaxed text-content-secondary text-pretty sm:text-[15px]">
                 {profile.aboutBio}
               </p>
             </div>
@@ -50,14 +50,14 @@ export function AboutJourneySection() {
                   <>
                     <div
                       aria-hidden="true"
-                      className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary-strong"
+                      className="mb-2.5 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-primary/10 text-primary-strong"
                     >
                       <StatIcon icon={stat.icon} />
                     </div>
-                    <span className="block font-mono text-2xl font-bold tabular-nums text-content-primary">
+                    <span className="block font-mono text-xl font-bold tabular-nums text-content-primary sm:text-2xl">
                       {value}
                     </span>
-                    <span className="mt-1 block text-xs font-medium text-content-secondary">
+                    <span className="mt-0.5 block text-xs font-medium text-content-secondary">
                       {stat.label}
                     </span>
                   </>
@@ -70,7 +70,7 @@ export function AboutJourneySection() {
                       href={stat.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="block rounded-2xl border border-border bg-surface-primary p-5 shadow-sm transition-[border-color,box-shadow] hover:border-primary/50 hover:shadow-md"
+                      className="block rounded-2xl border border-border bg-surface-primary p-4 shadow-sm transition-[border-color,box-shadow] hover:border-primary/50 hover:shadow-md"
                     >
                       {cardBody}
                     </a>
@@ -80,7 +80,7 @@ export function AboutJourneySection() {
                 return (
                   <div
                     key={stat.label}
-                    className="rounded-2xl border border-border bg-surface-primary p-5 shadow-sm"
+                    className="rounded-2xl border border-border bg-surface-primary p-4 shadow-sm"
                   >
                     {cardBody}
                   </div>
@@ -90,12 +90,12 @@ export function AboutJourneySection() {
           </div>
 
           {/* Right Column: Full-height Learning Journey card (clean header, no Timeline badge) */}
-          <div className="flex flex-col rounded-2xl border border-border bg-surface-primary p-6 shadow-sm sm:p-7 lg:col-span-6">
-            <h3 className="mb-6 text-lg font-bold text-content-primary">
+          <div className="flex flex-col rounded-2xl border border-border bg-surface-primary p-5 shadow-sm sm:p-6 lg:col-span-6">
+            <h3 className="mb-4 text-lg font-bold text-content-primary">
               Learning Journey
             </h3>
 
-            <div className="relative flex-1 space-y-7 pl-8">
+            <div className="relative flex-1 space-y-4.5 pl-8">
               <div
                 aria-hidden="true"
                 className="absolute top-2 bottom-2 left-[7px] w-[2px]"
@@ -121,7 +121,7 @@ export function AboutJourneySection() {
                   </span>
 
                   <span
-                    className={`mb-2 inline-block rounded-full px-2.5 py-0.5 font-mono text-xs font-semibold ${
+                    className={`mb-1 inline-block rounded-full px-2.5 py-0.5 font-mono text-xs font-semibold ${
                       item.isCurrent
                         ? "bg-marquee-bg text-primary-strong"
                         : "bg-surface-main text-content-secondary"
@@ -130,11 +130,11 @@ export function AboutJourneySection() {
                     {item.period}
                   </span>
 
-                  <h4 className="text-base font-bold text-content-primary">
+                  <h4 className="text-[15px] font-bold text-content-primary">
                     {item.institution}
                   </h4>
 
-                  <p className="mt-1 text-sm leading-relaxed text-content-secondary">
+                  <p className="mt-0.5 text-xs leading-relaxed text-content-secondary sm:text-[13.5px]">
                     {item.summary}
                     {item.emphasis ? <em>{item.emphasis}</em> : null}
                     {item.trailingSummary ?? null}

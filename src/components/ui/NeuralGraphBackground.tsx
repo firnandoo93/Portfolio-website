@@ -18,7 +18,8 @@ interface PulseWave {
   alpha: number;
 }
 
-const NODE_COLORS = ["#5D58E0", "#8884FF", "#A18DDA"] as const;
+const NODE_COLORS_LIGHT = ["#5D58E0", "#8884FF", "#A18DDA"] as const;
+const NODE_COLORS_DARK = ["#A5A1FF", "#817CFC", "#C4B8F6"] as const;
 
 export function NeuralGraphBackground() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -34,6 +35,7 @@ export function NeuralGraphBackground() {
 
     const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
     let reduceMotion = motionQuery.matches;
+    let isDark = document.documentElement.classList.contains("dark");
 
     let width = 0;
     let height = 0;
@@ -48,6 +50,7 @@ export function NeuralGraphBackground() {
         68,
         Math.max(28, Math.floor((width * height) / 16000))
       );
+      const palette = isDark ? NODE_COLORS_DARK : NODE_COLORS_LIGHT;
       for (let i = 0; i < count; i += 1) {
         nodes.push({
           x: Math.random() * width,
@@ -55,7 +58,7 @@ export function NeuralGraphBackground() {
           vx: (Math.random() - 0.5) * 0.35,
           vy: (Math.random() - 0.5) * 0.35,
           r: 1.8 + Math.random() * 2.2,
-          color: NODE_COLORS[i % NODE_COLORS.length],
+          color: palette[i % palette.length],
         });
       }
     }
@@ -82,7 +85,9 @@ export function NeuralGraphBackground() {
       ctx!.clearRect(0, 0, width, height);
 
       // Subtle background coordinate grid
-      ctx!.strokeStyle = "rgba(136, 132, 255, 0.065)";
+      ctx!.strokeStyle = isDark
+        ? "rgba(149, 144, 255, 0.055)"
+        : "rgba(136, 132, 255, 0.065)";
       ctx!.lineWidth = 1;
       for (let x = 0; x < width; x += 40) {
         ctx!.beginPath();
@@ -116,6 +121,8 @@ export function NeuralGraphBackground() {
         }
       }
 
+      const edgeRgb = isDark ? "165, 161, 255" : "93, 88, 224";
+
       // Connect nearby nodes
       const maxEdgeDist = 140;
       for (let i = 0; i < nodes.length; i += 1) {
@@ -125,8 +132,8 @@ export function NeuralGraphBackground() {
             nodes[i].y - nodes[j].y
           );
           if (dist < maxEdgeDist) {
-            const alpha = (1 - dist / maxEdgeDist) * 0.24;
-            ctx!.strokeStyle = `rgba(93, 88, 224, ${alpha.toFixed(3)})`;
+            const alpha = (1 - dist / maxEdgeDist) * (isDark ? 0.28 : 0.24);
+            ctx!.strokeStyle = `rgba(${edgeRgb}, ${alpha.toFixed(3)})`;
             ctx!.lineWidth = 1;
             ctx!.beginPath();
             ctx!.moveTo(nodes[i].x, nodes[i].y);
@@ -141,8 +148,8 @@ export function NeuralGraphBackground() {
         for (const n of nodes) {
           const dist = Math.hypot(pointer.x - n.x, pointer.y - n.y);
           if (dist < 175) {
-            const alpha = (1 - dist / 175) * 0.5;
-            ctx!.strokeStyle = `rgba(93, 88, 224, ${alpha.toFixed(3)})`;
+            const alpha = (1 - dist / 175) * (isDark ? 0.58 : 0.5);
+            ctx!.strokeStyle = `rgba(${edgeRgb}, ${alpha.toFixed(3)})`;
             ctx!.lineWidth = 1.25;
             ctx!.beginPath();
             ctx!.moveTo(pointer.x, pointer.y);
@@ -158,7 +165,7 @@ export function NeuralGraphBackground() {
           ? Math.max(0, 1 - Math.hypot(pointer.x - n.x, pointer.y - n.y) / 175)
           : 0;
         ctx!.fillStyle = n.color;
-        ctx!.globalAlpha = 0.35 + boost * 0.55;
+        ctx!.globalAlpha = (isDark ? 0.45 : 0.35) + boost * 0.5;
         ctx!.beginPath();
         ctx!.arc(n.x, n.y, n.r + boost * 2, 0, Math.PI * 2);
         ctx!.fill();
@@ -176,7 +183,7 @@ export function NeuralGraphBackground() {
           pulses.splice(i, 1);
           continue;
         }
-        ctx!.strokeStyle = `rgba(93, 88, 224, ${p.alpha.toFixed(3)})`;
+        ctx!.strokeStyle = `rgba(${edgeRgb}, ${p.alpha.toFixed(3)})`;
         ctx!.lineWidth = 1.5;
         ctx!.beginPath();
         ctx!.arc(p.x, p.y, p.r, 0, Math.PI * 2);
@@ -217,6 +224,21 @@ export function NeuralGraphBackground() {
       reduceMotion = e.matches;
     }
 
+    const themeObserver = new MutationObserver(() => {
+      const nextDark = document.documentElement.classList.contains("dark");
+      if (nextDark === isDark) return;
+      isDark = nextDark;
+      const palette = isDark ? NODE_COLORS_DARK : NODE_COLORS_LIGHT;
+      for (let i = 0; i < nodes.length; i += 1) {
+        nodes[i].color = palette[i % palette.length];
+      }
+      drawFrame();
+    });
+    themeObserver.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["class"],
+    });
+
     resize();
     loop();
 
@@ -228,6 +250,7 @@ export function NeuralGraphBackground() {
 
     return () => {
       window.cancelAnimationFrame(rafId);
+      themeObserver.disconnect();
       window.removeEventListener("resize", resize);
       container.removeEventListener("pointermove", onPointerMove);
       container.removeEventListener("pointerleave", onPointerLeave);

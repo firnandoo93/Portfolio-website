@@ -185,18 +185,18 @@ export function HousePriceDemoSection() {
   return (
     <section
       id="demos"
-      className="border-b border-border bg-surface-main py-20 sm:py-28"
+      className="snap-section relative bg-transparent py-10 sm:py-12 lg:flex lg:min-h-[calc(100dvh-4rem)] lg:flex-col lg:justify-center lg:py-8"
     >
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Interactive Demo"
           title="Interactive Demo"
-          className="mb-10 sm:mb-12"
+          className="mb-5 sm:mb-6"
         />
 
         <div className="overflow-hidden rounded-2xl border border-border bg-surface-primary shadow-sm">
           {/* Card Header */}
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-6 py-4 sm:px-8">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-5 py-3 sm:px-6">
             <div className="flex items-center gap-3">
               <div
                 aria-hidden="true"
@@ -229,16 +229,16 @@ export function HousePriceDemoSection() {
             <span className="inline-flex items-center gap-2 rounded-full border border-success-border bg-success-bg px-3 py-1 font-mono text-xs font-semibold text-success-text">
               <span
                 aria-hidden="true"
-                className="h-2 w-2 rounded-full bg-emerald-600"
+                className="h-2 w-2 rounded-full bg-emerald-600 dark:bg-emerald-400"
               />
               FastAPI + scikit-learn
             </span>
           </div>
 
           {/* 2-Column Interactive Workspace */}
-          <div className="grid grid-cols-1 gap-8 p-6 sm:p-8 lg:grid-cols-12">
+          <div className="grid grid-cols-1 gap-6 p-5 sm:p-6 lg:grid-cols-12 lg:gap-7">
             {/* Left: Live Model Inputs */}
-            <div className="space-y-5 lg:col-span-7">
+            <div className="space-y-3.5 lg:col-span-7">
               <div className="flex items-center justify-between">
                 <span className="font-mono text-xs font-semibold uppercase tracking-wider text-content-secondary">
                   Model Inputs
@@ -311,9 +311,9 @@ export function HousePriceDemoSection() {
               </div>
 
               {/* FullBath Segmented Buttons + Total Rooms */}
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-3">
                 <div className="sm:col-span-2">
-                  <span className="mb-2 block text-sm font-medium text-content-primary">
+                  <span className="mb-1.5 block text-sm font-medium text-content-primary">
                     Full Bathrooms
                   </span>
                   <div className="grid grid-cols-5 gap-2">
@@ -327,9 +327,9 @@ export function HousePriceDemoSection() {
                           onClick={() =>
                             setValues((prev) => ({ ...prev, FullBath: count }))
                           }
-                          className={`rounded-lg border py-2 font-mono text-sm font-semibold tabular-nums transition-colors cursor-pointer ${
+                          className={`rounded-lg border py-1.5 font-mono text-sm font-semibold tabular-nums transition-colors cursor-pointer ${
                             selected
-                              ? "border-primary bg-primary text-content-primary"
+                              ? "border-primary bg-primary text-content-on-primary"
                               : "border-border bg-surface-main text-content-secondary hover:border-primary/40 hover:text-content-primary"
                           }`}
                         >
@@ -342,7 +342,7 @@ export function HousePriceDemoSection() {
                 <div>
                   <label
                     htmlFor="tot-rms"
-                    className="mb-2 block text-sm font-medium text-content-primary"
+                    className="mb-1.5 block text-sm font-medium text-content-primary"
                   >
                     Total Rooms
                   </label>
@@ -353,13 +353,13 @@ export function HousePriceDemoSection() {
                     max={30}
                     value={values.TotRmsAbvGrd}
                     onChange={(e) => updateField("TotRmsAbvGrd", e.target.value)}
-                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-2 font-mono text-base tabular-nums text-content-primary sm:text-sm"
+                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-1.5 font-mono text-base tabular-nums text-content-primary sm:text-sm"
                   />
                 </div>
               </div>
 
               {/* Balanced 3x2 grid of remaining numeric features */}
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 <div>
                   <label
                     htmlFor="first-flr-sf"
@@ -375,7 +375,7 @@ export function HousePriceDemoSection() {
                     step={5}
                     value={values["1stFlrSF"]}
                     onChange={(e) => updateField("1stFlrSF", e.target.value)}
-                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-2 font-mono text-base tabular-nums text-content-primary sm:text-sm"
+                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-1.5 font-mono text-base tabular-nums text-content-primary sm:text-sm"
                   />
                 </div>
                 <div>
@@ -393,7 +393,7 @@ export function HousePriceDemoSection() {
                     step={5}
                     value={values.TotalBsmtSF}
                     onChange={(e) => updateField("TotalBsmtSF", e.target.value)}
-                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-2 font-mono text-base tabular-nums text-content-primary sm:text-sm"
+                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-1.5 font-mono text-base tabular-nums text-content-primary sm:text-sm"
                   />
                 </div>
                 <div>
@@ -411,7 +411,7 @@ export function HousePriceDemoSection() {
                     step={5}
                     value={values.GarageArea}
                     onChange={(e) => updateField("GarageArea", e.target.value)}
-                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-2 font-mono text-base tabular-nums text-content-primary sm:text-sm"
+                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-1.5 font-mono text-base tabular-nums text-content-primary sm:text-sm"
                   />
                 </div>
                 <div>
@@ -429,7 +429,7 @@ export function HousePriceDemoSection() {
                     step={5}
                     value={values.LotArea}
                     onChange={(e) => updateField("LotArea", e.target.value)}
-                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-2 font-mono text-base tabular-nums text-content-primary sm:text-sm"
+                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-1.5 font-mono text-base tabular-nums text-content-primary sm:text-sm"
                   />
                 </div>
                 <div>
@@ -446,7 +446,7 @@ export function HousePriceDemoSection() {
                     max={2030}
                     value={values.YearBuilt}
                     onChange={(e) => updateField("YearBuilt", e.target.value)}
-                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-2 font-mono text-base tabular-nums text-content-primary sm:text-sm"
+                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-1.5 font-mono text-base tabular-nums text-content-primary sm:text-sm"
                   />
                 </div>
                 <div>
@@ -463,13 +463,13 @@ export function HousePriceDemoSection() {
                     max={2030}
                     value={values.YearRemodAdd}
                     onChange={(e) => updateField("YearRemodAdd", e.target.value)}
-                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-2 font-mono text-base tabular-nums text-content-primary sm:text-sm"
+                    className="w-full rounded-lg border border-border-strong bg-surface-primary px-3 py-1.5 font-mono text-base tabular-nums text-content-primary sm:text-sm"
                   />
                 </div>
               </div>
 
               {validationError ? (
-                <p role="alert" className="text-xs font-medium text-red-700">
+                <p role="alert" className="text-xs font-medium text-danger">
                   {validationError}
                 </p>
               ) : (
@@ -481,9 +481,9 @@ export function HousePriceDemoSection() {
             </div>
 
             {/* Right: Live Prediction Output & Feature Importances */}
-            <div className="flex flex-col gap-6 lg:col-span-5">
+            <div className="flex flex-col gap-4 lg:col-span-5">
               <div>
-                <div className="mb-3 flex items-center justify-between gap-2">
+                <div className="mb-2 flex items-center justify-between gap-2">
                   <span className="font-mono text-xs font-semibold uppercase tracking-wider text-content-secondary">
                     Prediction Output
                   </span>
@@ -499,11 +499,11 @@ export function HousePriceDemoSection() {
                 <div
                   role="status"
                   aria-live="polite"
-                  className="rounded-xl border border-border bg-surface-main p-6"
+                  className="rounded-xl border border-border bg-surface-main p-4 sm:p-5"
                 >
                   {error ? (
                     <div className="space-y-2">
-                      <p className="text-sm font-semibold text-red-700">
+                      <p className="text-sm font-semibold text-danger">
                         Prediction unavailable
                       </p>
                       <p className="text-xs leading-relaxed text-content-secondary">
@@ -512,11 +512,11 @@ export function HousePriceDemoSection() {
                     </div>
                   ) : result ? (
                     <div
-                      className={`space-y-2 transition-opacity duration-150 ${
+                      className={`space-y-1.5 transition-opacity duration-150 ${
                         loading ? "opacity-65" : "opacity-100"
                       }`}
                     >
-                      <p className="font-mono text-4xl font-bold tracking-tight tabular-nums text-primary-strong">
+                      <p className="font-mono text-3xl font-bold tracking-tight tabular-nums text-primary-strong sm:text-4xl">
                         {usdFormatter.format(result.predicted_price)}
                       </p>
                       <p className="text-sm text-content-secondary">
@@ -526,7 +526,7 @@ export function HousePriceDemoSection() {
                           {formatCompactUsd(result.range_high)}
                         </span>
                       </p>
-                      <p className="pt-1 font-mono text-xs text-content-secondary">
+                      <p className="pt-0.5 font-mono text-xs text-content-secondary">
                         Model: {result.model_version}
                       </p>
                     </div>
@@ -544,10 +544,10 @@ export function HousePriceDemoSection() {
               </div>
 
               <div>
-                <h4 className="mb-3 text-sm font-bold text-content-primary">
+                <h4 className="mb-2 text-sm font-bold text-content-primary">
                   Top Feature Importances
                 </h4>
-                <div className="space-y-3">
+                <div className="space-y-2">
                   {displayedImportances.map((item) => {
                     const pct = Math.round(item.importance * 1000) / 10;
                     const barWidth = Math.min(100, (item.importance / 0.4) * 100);

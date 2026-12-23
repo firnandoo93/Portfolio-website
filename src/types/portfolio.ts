@@ -2,6 +2,11 @@ export type ProjectCategory = "Machine Learning" | "Data Analysis" | "Deep Learn
 
 export type ProjectStatus = "Completed" | "Case Study" | "In Progress";
 
+export interface ProjectStat {
+  label: string;
+  value: string;
+}
+
 export interface Project {
   id: string;
   title: string;
@@ -12,6 +17,7 @@ export interface Project {
   image: string;
   imageAlt: string;
   metric?: string;
+  stats?: ProjectStat[];
   demoUrl?: string;
   repoUrl?: string;
 }

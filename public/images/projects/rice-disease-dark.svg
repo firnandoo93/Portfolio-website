@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" fill="none">
+  <rect width="600" height="300" fill="#0B101B"/>
+  <!-- Left panel: Input leaf -->
+  <rect x="74" y="28" width="212" height="214" rx="14" fill="#121928" stroke="#27324A"/>
+  <rect x="86" y="40" width="188" height="190" rx="10" fill="#0E2620"/>
+  <path d="M126 218 C134 148, 174 88, 232 58 C222 126, 190 184, 126 218 Z" fill="#22C55E" fill-opacity="0.72"/>
+  <path d="M134 208 L222 72" stroke="#86EFAC" stroke-width="1.8" stroke-opacity="0.65" stroke-linecap="round"/>
+  <ellipse cx="170" cy="138" rx="12" ry="6" transform="rotate(-38 170 138)" fill="#D97706" fill-opacity="0.92"/>
+  <ellipse cx="192" cy="112" rx="8" ry="4.5" transform="rotate(-42 192 112)" fill="#B45309" fill-opacity="0.86"/>
+  <ellipse cx="158" cy="166" rx="9" ry="5" transform="rotate(-32 158 166)" fill="#D97706" fill-opacity="0.8"/>
+  <text x="180" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#C2CCE0">Input Leaf Sample</text>
+
+  <!-- Right panel: Attention overlay -->
+  <rect x="314" y="28" width="212" height="214" rx="14" fill="#121928" stroke="#27324A"/>
+  <defs>
+    <radialGradient id="spot1-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.94"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spot2-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#84CC16" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spot3-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="326" y="40" width="188" height="190" rx="10" fill="#0F172A"/>
+  <path d="M366 218 C374 148, 414 88, 472 58 C462 126, 430 184, 366 218 Z" fill="#0F766E" fill-opacity="0.72"/>
+  <path d="M374 208 L462 72" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="round"/>
+  <circle cx="410" cy="138" r="34" fill="url(#spot1-d)"/>
+  <circle cx="432" cy="112" r="24" fill="url(#spot2-d)"/>
+  <circle cx="398" cy="166" r="26" fill="url(#spot3-d)"/>
+  <text x="420" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#C2CCE0">Attention Heatmap</text>
+</svg>

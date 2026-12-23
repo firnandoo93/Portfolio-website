@@ -22,10 +22,11 @@ export function useActiveSection(sectionIds: readonly string[]): string {
         return;
       }
 
-      const probeY = window.scrollY + 140;
+      // Measure relative to viewport so nested positioned wrappers never skew offsetTop
+      const probeOffset = 140;
       let current = elements[0].id;
       for (const el of elements) {
-        if (el.offsetTop <= probeY) {
+        if (el.getBoundingClientRect().top <= probeOffset) {
           current = el.id;
         }
       }

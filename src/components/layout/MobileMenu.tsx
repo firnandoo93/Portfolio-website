@@ -58,7 +58,7 @@ export function MobileMenu({
       <div
         aria-hidden="true"
         onClick={onClose}
-        className="fixed inset-0 bg-slate-900/40 backdrop-blur-sm"
+        className="fixed inset-0 bg-slate-900/40 backdrop-blur-sm dark:bg-black/65"
       />
       <div
         id="mobile-menu"
@@ -145,7 +145,7 @@ export function MobileMenu({
           <a
             href="#contact"
             onClick={onClose}
-            className="flex w-full items-center justify-center rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-content-primary shadow-sm transition-colors hover:bg-primary-hover"
+            className="flex w-full items-center justify-center rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-content-on-primary shadow-sm transition-colors hover:bg-primary-hover"
           >
             Let&apos;s Connect
           </a>

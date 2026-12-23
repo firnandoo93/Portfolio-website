@@ -128,7 +128,7 @@ export function EmailDialog({ open, onClose }: EmailDialogProps) {
             href={profile.gmailComposeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-content-primary shadow-sm transition-colors hover:bg-primary-hover active:scale-[0.98]"
+            className="inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-content-on-primary shadow-sm transition-colors hover:bg-primary-hover active:scale-[0.98]"
           >
             <GmailIcon />
             <span>Open in Gmail</span>
@@ -155,7 +155,7 @@ export function EmailDialog({ open, onClose }: EmailDialogProps) {
 
           <div role="status" aria-live="polite" className="min-h-4 text-center">
             {copyState === "error" ? (
-              <p className="text-xs text-red-700">
+              <p className="text-xs text-danger">
                 Copy failed. Select the email address above and press Ctrl/Cmd+C.
               </p>
             ) : null}

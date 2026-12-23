@@ -18,7 +18,7 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-[100dvh] items-center overflow-hidden bg-surface-main pt-24 pb-16 lg:pt-20 lg:pb-12"
+      className="snap-section relative flex min-h-[100dvh] items-center overflow-hidden bg-surface-main pt-24 pb-16 lg:pt-20 lg:pb-12"
     >
       <NeuralGraphBackground />
 
@@ -45,7 +45,7 @@ export function HeroSection() {
             <div className="flex flex-wrap items-center gap-3.5 sm:gap-4">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-content-primary shadow-sm transition-colors hover:bg-primary-hover active:scale-[0.98]"
+                className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-content-on-primary shadow-sm transition-colors hover:bg-primary-hover active:scale-[0.98]"
               >
                 <span>See My Work</span>
                 <ArrowRightIcon />
@@ -67,7 +67,7 @@ export function HeroSection() {
                 aria-hidden="true"
               >
                 <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 motion-safe:animate-ping" />
-                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-600" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-600 dark:bg-emerald-400" />
               </span>
               <span>{profile.availabilityText}</span>
             </div>
@@ -76,7 +76,7 @@ export function HeroSection() {
           {/* Right Column: Framed Portrait Window Card */}
           <div className="flex justify-center lg:col-span-5 lg:justify-end">
             <div className="relative w-full max-w-sm sm:max-w-md lg:max-w-none">
-              <div className="group relative overflow-hidden rounded-2xl border border-border bg-surface-primary shadow-xl shadow-slate-200/70 transition-[border-color] duration-200 hover:border-primary/50">
+              <div className="group relative overflow-hidden rounded-2xl border border-border bg-surface-primary shadow-xl shadow-slate-200/70 transition-[border-color] duration-200 hover:border-primary/50 dark:shadow-black/45">
                 <div className="flex select-none items-center justify-between border-b border-border bg-surface-main px-4 py-3">
                   <div className="flex items-center gap-1.5" aria-hidden="true">
                     <span className="inline-block h-3 w-3 rounded-full border border-[#E0443E]/50 bg-[#FF5F56]" />
@@ -108,7 +108,7 @@ export function HeroSection() {
                     className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-surface-primary/90 via-surface-primary/30 to-transparent"
                   />
 
-                  <div className="absolute right-4 bottom-4 left-4 flex items-center gap-3 rounded-xl border border-border bg-surface-primary/95 p-3 shadow-lg shadow-slate-300/40 backdrop-blur-md sm:p-3.5">
+                  <div className="absolute right-4 bottom-4 left-4 flex items-center gap-3 rounded-xl border border-border bg-surface-primary/95 p-3 shadow-lg shadow-slate-300/40 backdrop-blur-md dark:shadow-black/50 sm:p-3.5">
                     <div
                       aria-hidden="true"
                       className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary-strong"

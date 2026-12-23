@@ -36,7 +36,7 @@ export function SkillsMarquee() {
     <section
       id="skills"
       aria-label="Technical skills"
-      className="relative overflow-hidden border-y border-marquee-border bg-marquee-bg py-5 sm:py-6"
+      className="relative shrink-0 overflow-hidden border-y border-marquee-border bg-marquee-bg/85 py-4 backdrop-blur-[2px] sm:py-5"
     >
       <div className="marquee-mask overflow-hidden">
         <div className="marquee-track">

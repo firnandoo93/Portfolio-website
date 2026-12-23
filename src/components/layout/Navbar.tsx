@@ -11,12 +11,12 @@ import {
   MailIcon,
   MenuIcon,
 } from "../ui/Icons";
+import { ThemeToggle } from "../ui/ThemeToggle";
 import { MobileMenu } from "./MobileMenu";
 
 export const NAV_ITEMS = [
   { id: "hero", label: "Home", href: "#hero" },
   { id: "about", label: "About", href: "#about" },
-  { id: "skills", label: "Skills", href: "#skills" },
   { id: "projects", label: "Projects", href: "#projects" },
   { id: "demos", label: "Demos", href: "#demos" },
   { id: "contact", label: "Contact", href: "#contact" },
@@ -143,6 +143,13 @@ export function Navbar({ onOpenEmail }: NavbarProps) {
                 <InstagramIcon />
               </a>
             </div>
+
+            <div
+              aria-hidden="true"
+              className="mx-0.5 hidden h-5 w-px bg-border sm:block"
+            />
+
+            <ThemeToggle />
 
             <button
               ref={toggleBtnRef}
